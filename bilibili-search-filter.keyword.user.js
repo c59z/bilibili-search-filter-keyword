@@ -1,7 +1,10 @@
 // ==UserScript==
 // @name         B站搜索结果标题过滤
 // @namespace    local.bilibili.search
-// @version      1.1
+// @version      1.2
+// @homepageURL  https://github.com/c59z/bilibili-search-filter-keyword
+// @updateURL    https://raw.githubusercontent.com/c59z/bilibili-search-filter-keyword/main/bilibili-search-filter.keyword.user.js
+// @downloadURL  https://raw.githubusercontent.com/c59z/bilibili-search-filter-keyword/main/bilibili-search-filter.keyword.user.js
 // @description  隐藏标题不含搜索词的视频，剩余卡片自动补位。
 // @match        https://search.bilibili.com/*
 // @grant        none
